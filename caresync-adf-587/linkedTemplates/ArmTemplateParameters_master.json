@@ -1,0 +1,51 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "caresync-adf-587"
+		},
+		"AzureDatabricks_connection_accessToken": {
+			"value": ""
+		},
+		"PostgreSql_source_password": {
+			"value": ""
+		},
+		"azuresql_ls_password": {
+			"value": ""
+		},
+		"ls_stoarage_accountKey": {
+			"value": ""
+		},
+		"AzureDatabricks_connection_properties_typeProperties_existingClusterId": {
+			"value": "1202-055320-u3he70lb"
+		},
+		"PostgreSql_source_properties_typeProperties_server": {
+			"value": "ep-fragrant-bar-a1rnu4q8-pooler.ap-southeast-1.aws.neon.tech"
+		},
+		"PostgreSql_source_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"PostgreSql_source_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		},
+		"azuresql_ls_properties_typeProperties_server": {
+			"value": "caresyncserver587.database.windows.net"
+		},
+		"azuresql_ls_properties_typeProperties_database": {
+			"value": "caresyncdata"
+		},
+		"azuresql_ls_properties_typeProperties_userName": {
+			"value": "caresync_rahul"
+		},
+		"ls_stoarage_properties_typeProperties_url": {
+			"value": "https://sgcaresync587.dfs.core.windows.net/"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
